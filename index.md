@@ -1,4 +1,4 @@
-# Privacy Policy for Star Points
+# Privacy Policy for StarPoints
 
 **Effective Date:** May 9, 2026
 **Developer:** KGApps
@@ -8,7 +8,7 @@
 
 ## Overview
 
-Star Points is a mobile app that helps parents track their children's chores and reward points. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.
+StarPoints is a mobile app that helps parents track their children's chores and reward points. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.
 
 We are committed to protecting your privacy. We do not sell your data, display advertisements, or share your personal information with third parties except as described below.
 
@@ -25,7 +25,7 @@ You may sign in using:
 - **Google Sign-In** — your Google account email and a unique identifier provided by Google. We do not receive your Google password.
 
 ### App Content You Create
-When you use Star Points, you enter:
+When you use StarPoints, you enter:
 - **Children's names** — first names (or nicknames) you provide for each child.
 - **Emoji avatars** — the emoji character you select to represent each child.
 - **Chores** — labels you create for household tasks.
@@ -51,7 +51,7 @@ We do not use your data for advertising, marketing, or any purpose beyond provid
 
 Your data is stored in **Google Firebase** (Firestore), a cloud database service provided by Google LLC. Firebase stores data on Google's secure servers and provides encryption in transit and at rest.
 
-By using Star Points, your data is subject to [Google's Privacy Policy](https://policies.google.com/privacy) as a sub-processor.
+By using StarPoints, your data is subject to [Google's Privacy Policy](https://policies.google.com/privacy) as a sub-processor.
 
 We do not store your data on our own servers.
 
@@ -59,7 +59,7 @@ We do not store your data on our own servers.
 
 ## Third-Party Services
 
-Star Points integrates with the following third-party service:
+StarPoints integrates with the following third-party service:
 
 | Service | Purpose | Privacy Policy |
 |---|---|---|
@@ -72,7 +72,7 @@ No other third-party analytics, advertising, or tracking services are used.
 
 ## Children's Privacy
 
-Star Points is designed for use by **parents and guardians**. Children do not create accounts or directly interact with the app's sign-in or data entry features.
+StarPoints is designed for use by **parents and guardians**. Children do not create accounts or directly interact with the app's sign-in or data entry features.
 
 We do not knowingly collect personal information directly from children under the age of 13. All data about children (names, avatars, points) is entered by the parent or guardian who holds the account.
 
@@ -169,7 +169,7 @@ If you are in the UK, you may contact the Information Commissioner's Office (ICO
 For the purposes of GDPR, the data controller is:
 
 KGApps
-Email:kgappsdevsupport@gmail.com
+Email: kgappsdevsupport@gmail.com
 
 To exercise any of your GDPR rights, please contact us at **kgappsdevsupport@gmail.com**. We will respond within 30 days.
 
@@ -188,7 +188,7 @@ In accordance with the California Online Privacy Protection Act (CalOPPA), we ma
 
 **Do Not Track Signals**
 
-California law requires us to disclose how we respond to Do Not Track (DNT) signals. Star Points does **not** engage in cross-site or cross-app tracking of users. We do not track users across third-party websites or apps, and we do not alter our data collection practices based on DNT signals because we do not track users in a manner that such signals are intended to prevent.
+California law requires us to disclose how we respond to Do Not Track (DNT) signals. StarPoints does **not** engage in cross-site or cross-app tracking of users. We do not track users across third-party websites or apps, and we do not alter our data collection practices based on DNT signals because we do not track users in a manner that such signals are intended to prevent.
 
 **Third-Party Tracking**
 
